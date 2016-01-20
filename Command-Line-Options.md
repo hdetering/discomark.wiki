@@ -61,7 +61,7 @@ In case you have a reference genome for any of your input taxa, specify the corr
 
 If you want to target specific sets of genes in your input data sets you can specify an annotation file with the `-a/--annot` option. If supplied, annotation terms will be included in the output to facilitate filtering for genes of interest.
 
-Annotation files are simple TAB-separated files of the format "gene_id<TAB>annotation_term".
+Annotation files are simple TAB-separated files of the format "gene_id\<TAB\>annotation_term".
 
 ## workflow control
 
