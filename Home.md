@@ -25,6 +25,8 @@ cp hamstr_out/species_A/*.cds.fa discomark_input/species_A/
 
 mkdir -p discomark_input/species_B
 cp hamstr_out/species_B/*.cds.fa discomark_input/species_B/
+
+[repeat for more input taxa]
 ```
 
 # Output
