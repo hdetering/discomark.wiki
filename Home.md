@@ -6,6 +6,27 @@ DiscoMark is a bioinformatics program designed to make it easy to develop **phyl
 
 Any kind of orthologous nucleotide sequence data can be used as input for marker design. So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/).
 
+*Important*: With default settings, HaMStr will output the CDS (with introns removed) as well as the primary gene sequence for each gene:
+```
+ls hamstr_out/species_A
+411847.cds.fa
+411847.fa
+411851.cds.fa
+411851.fa
+411858.cds.fa
+411858.fa
+[...]
+```
+
+For the sake of alignment quality it is advisable to use the CDS sequences as input. To to achieve that, e.g. copy the CDS sequences into a separate DiscoMark input folder:
+```
+mkdir -p discomark_input/species_A
+cp hamstr_out/species_A/*.cds.fa discomark_input/species_A/
+
+mkdir -p discomark_input/species_B
+cp hamstr_out/species_B/*.cds.fa discomark_input/species_B/
+```
+
 # Output
 
 The main output of DiscoMark is a set of PCR primer pairs that amplify the genes contained in the input data. The graphical, interactive HTML output, including the primer list as well as an alignment viewer showing the primer locations supports the user in selecting the primer pairs best suited for their research question. 
