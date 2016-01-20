@@ -57,9 +57,27 @@ The output folder (a/k/a "working directory") is specified by the `-d/--dir` opt
 
 In case you have a reference genome for any of your input taxa, specify the corresponding FASTA file with the `-r/--reference` option, e.g. `-r example/reference/Cloeon.fasta`.
 
+### annotations
+
+If you want to target specific sets of genes in your input data sets you can specify an annotation file with the `-a/--annot` option. If supplied, annotation terms will be included in the output to facilitate filtering for genes of interest.
+
+Annotation files are simple TAB-separated files of the format "gene_id<TAB>annotation_term".
+
+## workflow control
+
 ### repeating parts of a run
 
 In case you want to try different [configuration settings](Configuration) you can repeat parts of the pipeline by specifying the [pipeline step](Steps) to start from using the `-s/--step` option. In that case it is normally sufficient to specify the working directory and the step number, e.g.:
 ```bash
 python run_project -d my_output/ -s 5
 ```
+
+### deactivating steps
+
+Some [steps of the pipeline](Steps) might be unwanted (e.g. alignment trimming) or take a long time (e.g. online primer blast). You can use the following options to tell DiscoMark not to perform these steps:
+
+`--no-trim`
+do not trim alignments (using TrimAl)
+
+`--no-primer-blast`
+do not blast primers against NCBI database
