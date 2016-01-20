@@ -18,7 +18,7 @@ ls hamstr_out/species_A
 [...]
 ```
 
-For the sake of alignment quality it is advisable to use the CDS sequences as input. To to achieve that, e.g. copy the CDS sequences into a separate DiscoMark input folder:
+For the sake of alignment quality it is advisable to use the CDS sequences as input. To achieve that, e.g. copy the CDS sequences into a separate DiscoMark input folder:
 ```
 mkdir -p discomark_input/species_A
 cp hamstr_out/species_A/*.cds.fa discomark_input/species_A/
