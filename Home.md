@@ -8,7 +8,23 @@ Read more about how to fine-tune the marker discovery process:
 
 # Input data
 
-Any kind of orthologous nucleotide sequence data can be used as input for marker design. So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/).
+Any kind of orthologous **nucleotide sequence data** can be used as input for marker design. DiscoMark expects the input data to be structured as follows:
+* 1 folder per taxon (e.g. species)
+* 1 file per orthologous group (e.g. gene), with the filename starting with the ortholog id. *Note*: sequences  of all input species will be matched according to their ortholog id (which is the filename up to the first '.')
+
+example for 2 species and 3 genes:
+```
+├── Baetis
+│   ├── 413058.cds.fa
+│   ├── 413088.cds.fa
+│   └── 413294.cds.fa
+└── Cloeon
+    ├── 413058.cds.fa
+    ├── 413088.cds.fa
+    └── 413294.cds.fa
+```
+
+So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/).
 
 *Important*: With default settings, HaMStr will output the CDS (with introns removed) as well as the primary gene sequence for each gene:
 ```
