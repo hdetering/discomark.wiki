@@ -1,5 +1,4 @@
 # Overview
-[[images/DiscoMark_workflow.png|alt=DiscoMark workflow]]
 
 # 1: Combine input sequences
 
