@@ -24,9 +24,9 @@ example for 2 species and 3 genes:
     └── 413294.cds.fa
 ```
 
-So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/).
+So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/) (Ebersberger et al. 2009) and Orthograph (https://github.com/mptrsen/Orthograph).
 
-*Important*: With default settings, HaMStr will output the CDS (with introns removed) as well as the protein sequence for each gene:
+*Important*: With default settings, HaMStR will output the CDS (with introns removed) as well as the protein sequence for each gene:
 ```
 ls hamstr_out/species_A
 411847.cds.fa
@@ -37,17 +37,7 @@ ls hamstr_out/species_A
 411858.fa
 [...]
 ```
-
-DiscoMark assumes input to be DNA sequences. To achieve that, e.g. copy the CDS sequences into a separate input folder:
-```
-mkdir -p discomark_input/species_A
-cp hamstr_out/species_A/*.cds.fa discomark_input/species_A/
-
-mkdir -p discomark_input/species_B
-cp hamstr_out/species_B/*.cds.fa discomark_input/species_B/
-
-[repeat for more input taxa]
-```
+The current version of DiscoMark can take as input directly the output folders from the ortholog prediction.
 
 # Output
 
