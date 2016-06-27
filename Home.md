@@ -24,7 +24,7 @@ example for 2 species and 3 genes:
     └── 413294.cds.fa
 ```
 
-So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/) (Ebersberger et al. 2009) and Orthograph (https://github.com/mptrsen/Orthograph).
+So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/) (Ebersberger *et al.* 2009) and Orthograph (https://github.com/mptrsen/Orthograph).
 
 *Important*: With default settings, HaMStR will output the CDS (with introns removed) as well as the protein sequence for each gene:
 ```
@@ -43,7 +43,7 @@ The current version of DiscoMark can take as input directly the output folders f
 
 The main output of DiscoMark is a set of PCR primer pairs that amplify the genes contained in the input data. The graphical, interactive HTML output, including the primer list as well as an alignment viewer showing the primer locations supports the user in selecting the primer pairs best suited for their research question. 
 
-# Citation
+# How to cite DiscoMark
 
 Detering H, Rutschmann S, Simon S, Fredslund J, Monaghan MT (in press) DiscoMark: Nuclear marker discovery from orthologous sequences using low coverage genome data. *BioRxiv* **047282**, accepted for publication at Molecular Ecology Resources
 
@@ -57,3 +57,7 @@ If you use BlastN please also cite:
 Altschul SF, Madden TL, Schaffer AA *et al.* (1997) Gapped BLAST and PSI-BLAST: a new generation of protein database search programs. *Nucleic Acids Research*, **25**, 3389-3402.
 
 Camacho C, Coulouris G, Avagyan V *et al.* (2009) BLAST+: architecture and applications. *BMC Bioinformatics*, **10**, 421.
+
+# References
+
+Ebersberger I, Strauss S, von Haeseler A (2009) HaMStR: profile hidden markov model based search for orthologs in ESTs. *BMC Evolutionary Biology*, **9**, 157.
