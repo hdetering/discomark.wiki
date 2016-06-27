@@ -45,15 +45,15 @@ The main output of DiscoMark is a set of PCR primer pairs that amplify the genes
 
 # How to cite DiscoMark
 
-Detering H, Rutschmann S, Simon S, Fredslund J, Monaghan MT (in press) DiscoMark: Nuclear marker discovery from orthologous sequences using low coverage genome data. *BioRxiv* **047282**, accepted for publication at Molecular Ecology Resources
+Detering H, Rutschmann S, Simon S, Fredslund J, Monaghan MT (*in press*) DiscoMark: Nuclear marker discovery from orthologous sequences using low coverage genome data. *BioRxiv* **047282**, accepted for publication at Molecular Ecology Resources
 
-When using DiscoMark please also cite:
+When using DiscoMark please also cite:  
 Katoh K, Standley DM (2013) MAFFT multiple sequence alignment software version 7: improvements in performance and usability. *Molecular Biology and Evolution*, **30**, 772-780.
 
-If you use TrimAl please also cite:
-Capella-Gutierrez S, Silla-Martinez JM, Gabaldon T (2009) trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses. *Bioinformatics*, **25**, 1972-1973.
+If you use TrimAl please also cite:  
+Capella-Gutierrez S, Silla-Martinez JM, Gabaldon T (2009) trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses. *Bioinformatics*, **25**, 1972-1973.  
 
-If you use BlastN please also cite:
+If you use BlastN please also cite:  
 Altschul SF, Madden TL, Schaffer AA *et al.* (1997) Gapped BLAST and PSI-BLAST: a new generation of protein database search programs. *Nucleic Acids Research*, **25**, 3389-3402.
 
 Camacho C, Coulouris G, Avagyan V *et al.* (2009) BLAST+: architecture and applications. *BMC Bioinformatics*, **10**, 421.
