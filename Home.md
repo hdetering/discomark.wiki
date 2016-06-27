@@ -6,7 +6,7 @@ Read more about how to fine-tune the marker discovery process:
 * [Available command line options](https://github.com/hdetering/discomark/wiki/Command-Line-Options)
 * [How to configure DiscoMark](https://github.com/hdetering/discomark/wiki/Configuration)
 
-# DiscoMark input
+# Input data
 
 Any kind of orthologous **nucleotide sequence data** can be used as input for marker design. DiscoMark expects the input data to be structured as follows:
 * 1 folder per taxon (e.g. species)
@@ -26,7 +26,7 @@ example for 2 species and 3 genes:
 
 So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/) (Ebersberger *et al.* 2009) and Orthograph (https://github.com/mptrsen/Orthograph).
 
-*Important*: With default settings, HaMStR will output the CDS (with introns removed) as well as the protein sequence for each gene:
+**Important**: With default settings, HaMStR will output the CDS (with introns removed) as well as the protein sequence for each gene:
 ```
 ls hamstr_out/species_A
 411847.cds.fa
@@ -39,9 +39,9 @@ ls hamstr_out/species_A
 ```
 The current version of DiscoMark can take as input directly the output folders from the ortholog prediction.
 
-# DiscoMark output
+# Output data
 
-The main output of DiscoMark is a set of PCR primer pairs that amplify the genes contained in the input data. The graphical, interactive HTML output, including the primer list as well as an alignment viewer showing the primer locations supports the user in selecting the primer pairs best suited for their research question. 
+The main output of DiscoMark is a set of PCR primer pairs that amplify the markers contained in the input data. The graphical, interactive HTML output, including the primer list as well as an alignment viewer showing the primer locations supports the user in selecting the primer pairs best suited for their research question. 
 
 # How to cite DiscoMark
 
