@@ -42,14 +42,15 @@ cd hamstr.v13.2.4
 ```
 
 # use different reference set:
-- when working with insects you can for example use the [insecta set](http://www.deep-phylogeny.org/hamstr/download/datasets/hmmer3/)
+- when working with insects you can for example use the [insecta set](http://www.deep-phylogeny.org/hamstr/download/datasets/hmmer3/)  
 - after downloading the folder copy folder insecta_hmmer3-2 into hamstrsearch_local_v9/core_orthologs and copy folders in blast_dir into hamstrsearch_local_v9/blast_dir
 
-# run HaMStr:
-To predict putative orthologs from an input file (your contigs, here Baetis.fa) using the insecta data set as reference you can change the directory into the HaMStr folder, create a new folder data (which contains your input files), change into this folder, and run HaMStr with something like this:
-´´´
+# run HaMStr:  
+To predict putative orthologs from an input file (your contigs, here Baetis.fa) using the insecta data set as reference you can change the directory into the HaMStr folder, create a new folder data (which contains your input files), change into this folder, and run HaMStr with something like this:  
+
+```
 cd hamstr.v13.2.4
 mkdir data
-cd data # place your inout files in this folder
+cd data
 ../bin/hamstr -sequence_file=Baetis.fa -est -taxon=Baetis -hmmset=insecta_hmmer3-2 -refspec=apime_353,bommo_1242,capsp_2853,dappu_1391,ixosc_1169,trica_1449 -representative -relaxed
-´´´
+```
