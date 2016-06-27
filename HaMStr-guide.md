@@ -45,7 +45,8 @@ cd hamstr.v13.2.4
 - when working with insects you can for example use the [insecta set](http://www.deep-phylogeny.org/hamstr/download/datasets/hmmer3/)
 - after downloading the folder copy folder insecta_hmmer3-2 into hamstrsearch_local_v9/core_orthologs and copy folders in blast_dir into hamstrsearch_local_v9/blast_dir
 
-# run HaMStr with the Baetis.fa input file (i.e. your contigs) using as reference the insecta data set:
+# run HaMStr:
+To predict putative orthologs from an input file (your contigs, here Baetis.fa) using the insecta data set as reference you can change the directory into the HaMStr folder, create a new folder data (which contains your input files), change into this folder, and run HaMStr with something like this:
 ´´´
 cd hamstr.v13.2.4
 mkdir data
