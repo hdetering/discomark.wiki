@@ -1,9 +1,9 @@
-This is a small tutorial how to install and run HaMStr (Ebersberger *et al.* 2009). For detailed information please have a look at the [HaMStr] () webpage.
+This is a small tutorial how to install and run HaMStr (Ebersberger *et al.* 2009). For detailed information please have a look at the [HaMStr](http://www.deep-phylogeny.org/hamstr/) webpage.
 
 # Install all depending programs:
-- [HaMStr] (http://www.deep-phylogeny.org/hamstr/download/)
-- hmmsearch (http://hmmer.janelia.org/)
-- blastall: (ftp://ftp.ncbi.nih.gov/blast/executables/release/)
-- genewise version 2.2.0: (ftp://ftp.ebi.ac.uk/pub/software/unix/wise2/)
-- clustalw2: (http://www.clustal.org/download/current/)
-- mafft-linsi: (http://mafft.cbrc.jp/alignment/software/)
+- [HaMStr](http://www.deep-phylogeny.org/hamstr/download/)
+- [hmmsearch](http://hmmer.janelia.org/) version 3
+- [blastall](ftp://ftp.ncbi.nih.gov/blast/executables/release/) or alternatively you can also use [blast+](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
+- [genewise](ftp://ftp.ebi.ac.uk/pub/software/unix/wise2/) version 2.4.1
+- [clustalw2](http://www.clustal.org/download/current/)
+- [mafft-linsi](http://mafft.cbrc.jp/alignment/software/)
