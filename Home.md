@@ -26,7 +26,7 @@ example for 2 species and 3 genes:
 
 So far, DiscoMark is confirmed to work with output from the ortholog prediction program [HaMStR](http://www.deep-phylogeny.org/hamstr/) (Ebersberger *et al.* 2009) and Orthograph (https://github.com/mptrsen/Orthograph).
 
-**Note**: [Here](https://github.com/hdetering/discomark/wiki/short-HaMStr-guide) is a short guide how to install and run HaMStR 
+**Note**: [Here](https://github.com/hdetering/discomark/wiki/HaMStr-guide) is a short guide how to install and run HaMStR 
 
 **Important**: With default settings, HaMStR will output the CDS (with introns removed) as well as the protein sequence for each gene:
 ```
