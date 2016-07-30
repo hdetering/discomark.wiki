@@ -47,7 +47,7 @@ The main output of DiscoMark is a set of PCR primer pairs that amplify the marke
 
 # How to cite DiscoMark
 
-Detering H, Rutschmann S, Simon S, Fredslund J, Monaghan MT (2016) DiscoMark: Nuclear marker discovery from orthologous sequences using low coverage genome data. *BioRxiv* **047282**  
+Rutschmann S‡, Detering H‡, Simon S, Fredslund J, Monaghan MT (2016) DiscoMark: Nuclear marker discovery from orthologous sequences using draft genome data. Molecular Ecology Resources, DOI: 10.1111/1755-0998.12576. ‡, co-first authors
 
 When using DiscoMark please also cite:  
 Katoh K, Standley DM (2013) MAFFT multiple sequence alignment software version 7: improvements in performance and usability. *Molecular Biology and Evolution*, **30**, 772-780.
